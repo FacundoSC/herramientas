@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        tools:context=".MainActivity">
+
+    <androidx.fragment.app.FragmentContainerView
+            android:layout_width="wrap_content"
+              android:layout_height="wrap_content"
+              android:id="@+id/menu"
+              android:layout_gravity="center_horizontal"
+              android:name="com.faccordoba.firstapplication.Menu"
+              tools:layout="@layout/fragment_menu">
+    </androidx.fragment.app.FragmentContainerView>
+
+    <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center">
+        <ImageView
+                android:layout_width="@dimen/maximo"
+                android:layout_height="@dimen/maximo"
+                android:src="@drawable/herramientas"
+                android:layout_alignParentTop="true"/>
+
+
+    </RelativeLayout>
+
+
+</LinearLayout>
